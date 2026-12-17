@@ -1,0 +1,19 @@
+{
+  "name": "Dormitory Management",
+  "short_name": "Dormitory",
+  "description": "ระบบจัดการหอพัก",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f8ff",
+  "theme_color": "#0878e8",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
